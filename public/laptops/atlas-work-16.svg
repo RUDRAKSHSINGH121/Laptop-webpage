@@ -1,0 +1,21 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="56" fill="#090D1E"/>
+  <rect x="168" y="527" width="864" height="54" rx="27" fill="#B7C1D2" fill-opacity="0.58"/>
+  <rect x="234" y="196" width="732" height="404" rx="34" fill="#11172E" stroke="#4FE3FF" stroke-opacity="0.76" stroke-width="10"/>
+  <rect x="275" y="237" width="650" height="322" rx="18" fill="url(#paint0_linear_6_2)"/>
+  <rect x="356" y="314" width="105" height="154" rx="18" fill="#182746"/>
+  <rect x="484" y="279" width="105" height="189" rx="18" fill="#1D335A"/>
+  <rect x="612" y="347" width="105" height="121" rx="18" fill="#285E7E"/>
+  <rect x="740" y="246" width="105" height="222" rx="18" fill="#64F6FF" fill-opacity="0.75"/>
+  <circle cx="911" cy="205" r="168" fill="url(#paint1_radial_6_2)" fill-opacity="0.58"/>
+  <defs>
+    <linearGradient id="paint0_linear_6_2" x1="600" y1="237" x2="600" y2="559" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#132339"/>
+      <stop offset="1" stop-color="#162743"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial_6_2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(911 205) rotate(90) scale(168)">
+      <stop stop-color="#4FE3FF"/>
+      <stop offset="1" stop-color="#4FE3FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
